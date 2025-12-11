@@ -17,7 +17,7 @@ pip install -e .
 ## Package Structure
 
 ```
-src/rnn_gradients/
+rnn_gradients/
 ├── __init__.py          # Package initialization and exports
 ├── models.py            # RNN, LSTM, and regression model implementations
 ├── utils.py             # Data generation, loss functions, and utilities
